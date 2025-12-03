@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Define o conjunto de caracteres e a visualização -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulário Recebido</title> <!-- Título da aba -->
+
+  <!-- Importa o estilo do menu de navegação -->
+  <link rel="stylesheet" href="../css/menu.css" />
+  <!-- Importa estilo opcional do formulário (caso usado) -->
+  <link rel="stylesheet" href="../css/form.css" />
+
+  <!-- Estilo específico para esta página -->
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #d6d2d2;
+    }
+    
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background-color: #7a003c;
+      padding: 15px 0;
+    }
+
+    .menu a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .menu a:hover {
+      color: #ffccdd;
+    }
+    .container {
+      max-width: 600px;
+      margin: 100px auto;
+      padding: 20px;
+      background-color: #f7f7f7;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    #resultado h2 {
+      color: #7a003c;
+      margin-bottom: 15px;
+    }
+
+    #resultado p {
+      font-size: 16px;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Menu superior padrão do site -->
+  <nav class="menu">
+    <a href="../html/index.html">Início</a>
+    <a href="form.html">Formulário</a>
+    <a href="about.html">Sobre</a>
+    <a href="signin.html" onclick="sair()">Sair</a>
+  </nav>
+
+  <!-- Container que mostrará os dados recebidos -->
+  <div class="container">
+    <div id="resultado"></div>
+  </div>
+
+  <!-- Script para capturar dados via GET e exibir -->
+  <script>
+    // Quando a página carrega...
+    window.onload = function () {
+      alert("Dados enviados com sucesso!"); // Mensagem de confirmação
+
+      // Captura os parâmetros da URL usando URLSearchParams
+      const urlParams = new URLSearchParams(window.location.search);
+      const nome = urlParams.get('nome');       // Pega o valor do campo "nome"
+      const email = urlParams.get('email');     // Pega o valor do campo "email"
+      const mensagem = urlParams.get('mensagem'); // Pega o valor do campo "mensagem"
+
+      // Exibe os dados em "resultado"
+      document.getElementById('resultado').innerHTML = `
+        <h2>Dados Recebidos:</h2>
+        <p><strong>Nome:</strong> ${nome}</p>
+        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Mensagem:</strong> ${mensagem}</p>
+      `;
+    };
+
+    // Função de logout (remove dados do usuário do localStorage)
+    function sair() {
+      localStorage.removeItem("token");
+      localStorage.removeItem("userLogado");
+      window.location.href = "signin.html"; // Redireciona para login
+    }
+  </script>
+</body>
+</html>
+

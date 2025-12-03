@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <!-- Configuração dos caracteres e visualização -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Importa ícones da Font Awesome para mostrar o olho no campo de senha -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    
+    <link rel="stylesheet" href="../css/signup.css" /> <!-- Importa o estilo personalizado do formulário de cadastro -->
+    
+    <title>Singup</title> <!-- Título da página-->
+  </head>
+  <body>
+    
+    <!-- Container centralizado com o formulário de cadastro -->
+    <div class="container">
+      <div class="card">
+        <!-- Título do formulário -->
+        <h1>Cadastrar</h1>
+
+        <!-- Mensagens de erro ou sucesso (inicialmente escondido)-->
+        <div id="msgError"></div>
+        <div id="msgSuccess"></div>
+
+        <!-- Campo para nome -->
+        <div class="label-float">
+          <input type="text" id="nome" placeholder=" " required />
+          <label id="labelNome" for="nome">Nome</label>
+        </div>
+
+        <!-- Campo para nome de usuário -->
+        <div class="label-float">
+          <input type="text" id="usuario" placeholder=" " required />
+          <label id="labelUsuario" for="usuario">Usuário</label>
+        </div>
+
+        <!-- Campo de senha com ícone para exibir ou ocultar -->
+        <div class="label-float">
+          <input type="password" id="senha" placeholder=" " required />
+          <label id="labelSenha" for="senha">Senha</label>
+          <i id="verSenha" class="fa fa-eye" aria-hidden="true"></i>
+        </div>
+
+        <!-- Campo de confirmação de senha com ícone para exibir ou ocultar -->
+        <div class="label-float">
+          <input type="password" id="confirmSenha" placeholder=" " required />
+          <label id="labelConfirmSenha" for="confirmSenha"
+            >Confirmar Senha</label
+          >
+          <i id="verConfirmSenha" class="fa fa-eye" aria-hidden="true"></i>
+        </div>
+
+        <!-- Botão que executa a função de cadastro definida no JS -->
+        <div class="justify-center">
+          <button onclick="cadastrar()">Cadastrar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Script que contém as validações e lógica de cadastro -->
+    <script src="../js/signup.js"></script>
+  </body>
+</html>

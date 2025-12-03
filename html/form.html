@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Configuração de caracteres e visualização -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulário</title>
+
+  <!-- Estilo do menu externo -->
+  <link rel="stylesheet" href="../css/menu.css" />
+
+  <!-- Estilos internos para layout e formatação da página -->
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #d6d2d2;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background-color: #ffffff80;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #7A003C;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .btn {
+      background-color: #7A003C;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #a01c53;
+    }
+  </style>
+</head>
+<body>
+  <!-- Menu de navegação padrão -->
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <a href="form.html">Formulário</a>
+    <a href="about.html">Sobre</a>
+    <a href="signin.html" onclick="sair()">Sair</a>
+  </nav>
+
+  <!-- Container principal do formulário -->
+  <div class="container">
+    <h1>Formulário</h1>
+
+    <!-- Formulário com envio via método GET para formAction.html -->
+    <form method="GET" action="formAction.html" onsubmit="return validarFormulario()">
+      <!-- Campo de texto para o nome -->
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <!-- Campo para e-mail com validação automática -->
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <!-- Campo de texto para a mensagem -->
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+      <!-- Botão de envio -->
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </div>
+
+  <!-- Script com funções extras -->
+  <script src="../js/index.js"></script>
+
+  <script>
+    // Função de validação
+    function validarFormulario() {
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+      // Verifica se algum campo está vazio (extra para reforçar a validação)
+      if (!nome || !email || !mensagem) {
+        alert("Por favor, preencha todos os campos corretamente.");
+        return false; // Impede envio
+      }
+
+      // Alerta simples antes de redirecionar
+      alert("Dados enviados com sucesso!");
+      return true; // Permite envio
+    }
+  </script>
+</body>
+</html>
+
+

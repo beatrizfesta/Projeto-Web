@@ -1,0 +1,135 @@
+/* Importa a fonte Roboto do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Define estilo padrão para todos os elementos */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  box-sizing: border-box;
+}
+
+/* Estilo do corpo da página */
+body {
+  background-color: #d6d2d2;
+  background-repeat: no-repeat;
+  background-position: top 40px left 40px;
+  background-size: 150px auto;
+  background-attachment: fixed;
+  height: 100vh;
+}
+
+/* Container centralizador */
+.container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 80px;
+}
+
+/* Cartão do formulário */
+.card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.2);
+  width: 400px;
+}
+
+/* Título principal */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #272262;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* Container do input com label flutuante */
+.label-float {
+  position: relative;
+  margin-top: 25px;
+}
+
+/* Estilo do input */
+.label-float input {
+  width: 100%;
+  padding: 10px 5px;
+  border: none;
+  border-bottom: 2px solid #272262;
+  background-color: transparent;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s ease-out;
+}
+
+/* Estilo do label que flutua sobre o input */
+.label-float label {
+  position: absolute;
+  top: 10px;
+  left: 5px;
+  color: #272262;
+  pointer-events: none; /* Impede clique*/
+  transition: all 0.3s ease-out;
+}
+
+/* Quando o input recebe foco ou está preenchido */
+.label-float input:focus + label,
+.label-float input:valid + label {
+  font-size: 13px;
+  top: -10px;
+  color: #4038a0;
+}
+
+/* Ícone do olho para exibir/ocultar senha */
+.fa-eye {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #272262;
+  font-size: 18px;
+}
+
+/* Estilo do botão de cadastrar */
+button {
+  width: 100%;
+  margin-top: 30px;
+  padding: 10px 0;
+  background-color: #7a003c;
+  color: white;
+  font-size: 14pt;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+  box-shadow: 2px 2px 6px #aaa;
+}
+
+/* Efeito ao passar o mouse no botão */
+button:hover {
+  background-color: #50002a;
+}
+
+/* Mensagens de erro e sucesso */
+#msgError, #msgSuccess {
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 4px;
+  display: none;
+}
+
+/* Mensagem de erro de senha inválida*/
+#msgError {
+  background-color: #ffbbbb;
+  color: #ff0000;
+}
+
+/* Mensagem de sucesso de cadastro realizado */
+#msgSuccess {
+  background-color: #bbffbe;
+  color: #00bb00;
+}

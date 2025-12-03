@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <!-- Configuração dos caracteres e visualização -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Importa ícones da Font Awesome para mostrar o olho no campo de senha -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    
+    <link rel="stylesheet" href="../css/signin.css" /> <!-- Importa o CSS específico da página de login -->
+
+    <title>Singin</title> <!-- Título da aba -->
+  </head>
+  <body>
+    
+    <!-- Container centralizado com o formulário de login -->
+    <div class="container">
+      <div class="card">
+        <h1>Entrar</h1>
+
+        <!-- Mensagem de erro (inicialmente escondida) -->
+        <div id="msgError"></div>
+
+        <!-- Campo de usuário -->
+        <div class="label-float">
+          <input type="text" id="usuario" placeholder="" required />
+          <label id="userLabel" for="usuario">Usuario</label>
+        </div>
+
+        <!-- Campo de senha com ícone para exibir ou ocultar -->
+        <div class="label-float">
+          <input type="password" id="senha" placeholder="" required />
+          <label id="senhaLabel" for="senha">Senha</label>
+          <i class="fa fa-eye" aria-hidden="true"></i>
+        </div>
+
+        <!-- Botão de login -->
+        <div class="justify-center">
+          <button class="button" onclick="entrar()">Entrar</button>
+
+        </div>
+
+        <!-- Linha divisória -->
+        <div class="justify-center">
+          <hr />
+        </div>
+
+        <!-- Link para cadastro -->
+        <p>
+          Não tem uma conta?
+          <a href="./signup.html">
+            Cadastre-se
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Script JS que contém a função 'entrar()' para autenticação -->
+    <script src="../js/signin.js"></script>
+  </body>
+</html>

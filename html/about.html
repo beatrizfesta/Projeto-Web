@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Configuração dos caracteres e visualização -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sobre</title>  <!-- Título da aba do navegador -->
+  <link rel="stylesheet" href="../css/menu.css" /> <!-- Importa o CSS do menu de navegação -->
+  
+  <!-- Estilo da página "Sobre" -->
+  <style> 
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #d6d2d2;
+    }
+
+    /* Container centralizado com sombra e espaçamento */
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      background-color: #ffffff80;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Título principal*/
+    h1 {
+      color: #7A003C;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    /* Estilo dos parágrafos */
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!-- Menu fixo no topo, mesmo padrão das outras páginas -->
+  <nav class="menu">
+    <a href="../html/index.html">Início</a>
+    <a href="../html/form.html">Formulário</a>
+    <a href="../html/about.html">Sobre</a>
+    <a href="../html/signin.html" onclick="sair()">Sair</a> <!-- Função de logout -->
+  </nav>
+  
+  <!-- Conteúdo principal da página "Sobre" -->
+  <div class="container">
+    <h1>Sobre o Projeto</h1>
+    <p>
+      Este site foi desenvolvido como parte da atividade somativa da disciplina de Fundamentos de Programação Web. O foco é a aplicação de HTML, CSS e JavaScript, sem uso de frameworks, com funcionalidades básicas como cadastro de usuário, login, formulário com validação e exibição de dados via método GET.
+    </p>
+    <p>
+      O objetivo é demonstrar domínio das linguagens do lado cliente e a organização de um site funcional, responsivo e interativo.
+    </p>
+  </div>
+
+  <!-- Script que contém a função sair(), usada no menu -->
+  <script src="../js/index.js"></script>
+</body>
+</html>
+

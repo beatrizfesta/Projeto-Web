@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Configuração dos caracteres e visualização -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Início</title> <!-- Título da aba do navegador -->
+  <link rel="stylesheet" href="../css/menu.css" /> <!-- Importa o CSS do menu de navegação -->
+  
+  <!-- Estilo interno da página inicial-->
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background-color: #d6d2d2;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Estilo do menu principal da página */
+  .menu {
+    background-color: #7a003c; 
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  /* Estilo dos links do menu */
+  .menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  /* Efeito hover nos links */
+  .menu a:hover {
+    text-decoration: underline;
+    color: #ffb3c1; 
+  }
+
+  /* Centraliza o conteúdo principal */
+  .container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Estilo do texto que mostra o nome do usuário logado */
+  #logado {
+    font-size: 24px;
+    color: #272262;
+    margin-bottom: 20px;
+  }
+
+  /* Estilo do botão de sair */
+  .btn {
+    padding: 10px 20px;
+    background-color: #7a003c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #50002a;
+  }
+</style>
+</head>
+<body>
+  <!-- Menu fixo no topo, mesmo padrão das outras páginas -->
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <a href="form.html" onclick="formulario()">Formulário</a>
+    <a href="about.html" onclick="sobre()">Sobre</a>
+    <a href="#" onclick="sair()">Sair</a>
+  </nav>
+
+  <!-- Container central da página -->
+  <div class="container">
+    <!-- Local onde o nome do usuário logado será exibido -->
+    <h1 id="logado"></h1>
+    <button class="btn" onclick="sair()">Sair</button> <!-- Botão para sair da conta -->
+  </div>
+
+  <!-- Script que contém a função sair(), usada no menu -->
+  <script src="../js/index.js"></script>
+</body>
+</html>
+

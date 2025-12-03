@@ -1,0 +1,165 @@
+/* Importa a fonte Roboto do Google Fonts para uso no site */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+/* Estilo padrão para todos os elementos */
+* {
+  margin: 0; /*Remove margem e espaçamento*/
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Estiliza o corpo da página */
+body {
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: contain; 
+  background-color: #d6d2d2;
+  height: 100vh;
+}
+
+/* Centraliza o conteúdo na tela */
+.container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 100px;
+}
+
+/* Estiliza o cartão de login */
+.card {
+  background-color: #ffffff80;
+  padding: 30px;
+  border-radius: 4%;
+  box-shadow: 3px 3px 1px 0px #00000060
+}
+
+/* Estilo do título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #272262;
+  font-size: 36px; 
+  font-weight: bold;
+}
+
+/* Estilo do input de texto e senha */
+.label-float input{
+  width: 100%;
+  padding: 5px 5px;
+  display: inline-block;
+  border: 0;
+  border-bottom: 2px solid #272262;
+  background-color: transparent;
+  outline: none;
+  min-width: 180px;
+  font-size: 16px;
+  transition: all .3s ease-out;
+  border-radius: 0;
+  
+}
+
+/* Espaçamento para o label flutuante */
+.label-float{
+  position: relative;
+  padding-top: 13px;
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+
+/* Cor da borda ao focar no campo */
+.label-float input:focus{
+  border-bottom: 2px solid #4038a0;
+}
+
+/* Estilo do label que flutua */
+.label-float label{
+  color: #272262;
+  pointer-events: none; /* Evita cliques */
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin-top: 13px;
+  transition: all .3s ease-out;
+}
+
+/* Quando o input recebe foco ou está preenchido */
+.label-float input:focus + label,
+.label-float input:valid + label{
+  font-size: 13px;
+  margin-top: 0;
+  color: #4038a0
+}
+
+/* Estilo do botão de login */
+.button {
+  width: 100%;
+  margin-top: 30px;
+  padding: 10px 0;
+  background-color: #7a003c;
+  color: white;
+  font-size: 14pt;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+  box-shadow: 2px 2px 6px #aaa;
+}
+
+/* Efeito hover no botão */
+button:hover {
+  background-color: #50002a; 
+}
+
+/* Centraliza itens com flexbox */
+.justify-center{
+  display: flex;
+  justify-content: center;
+}
+
+/* Estilo da linha divisória */
+hr{
+  margin-top: 10%;
+  margin-bottom: 10%;
+  width: 60%;
+}
+
+/* Estilo do parágrafo */
+p{
+  color: #272262;
+  font-size: 14pt;
+  text-align: center;
+}
+
+/* Estilo do link */
+a {
+  color: #7a003c; 
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Efeito ao passar o mouse no link */
+a:hover {
+  color: #50002a;
+  text-decoration: underline;
+}
+
+/* Ícone do olho para exibir/ocultar senha */
+.fa-eye {
+  position: absolute;
+  top: 20px; 
+  right: 10px;
+  cursor: pointer;
+  color: #272262;
+}
+
+/* Mensagem de erro de login inválido*/
+ #msgError{
+  text-align: center;
+  color: #ff0000;
+  background-color: #ffbbbb;
+  padding: 10px;
+  border-radius: 4px;
+  display: none; /* Escondido por padrão */
+}
